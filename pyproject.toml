@@ -1,0 +1,19 @@
+[project]
+name = "dsprog2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "fuurinn", email = "fuurinn3876@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "flet>=1.1.4",
+]
+
+[project.scripts]
+dsprog2 = "dsprog2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
